@@ -11,6 +11,8 @@ using MudBlazor.Extensions;
 using MudBlazor.Extensions.Options;
 using MudBlazor.Services;
 
+ClayCorporateCulture.Apply();
+
 var builder = WebApplication.CreateBuilder(args);
 
 // Конфигурация: appsettings.json + web.config
